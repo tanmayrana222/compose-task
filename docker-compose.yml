@@ -1,0 +1,20 @@
+services:
+  container1:
+    image: tanmay121rana/500122662
+    container_name: container1
+    ports:
+      - "8090:80"
+    volumes:
+      - MyDvol:/shared
+
+  container2:
+    image: tanmay121rana/500122662
+    container_name: container2
+    ports:
+      - "8091:80"
+    volumes:
+      - MyDvol:/shared
+
+volumes:
+  MyDvol:
+    external: true
